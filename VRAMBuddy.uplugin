@@ -1,0 +1,36 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"EngineVersion": "5.7.0",
+	"FriendlyName": "VRAMBuddy",
+	"Description": "A lightweight Editor Utility tool to analyze texture VRAM usage and apply quick optimizations.",
+	"Category": "Editor",
+	"CreatedBy": "NightMoon",
+	"CreatedByURL": "",
+	"DocsURL": "https://docs.google.com/document/d/1pSSALUY5N64y2iZqHelJXveL4eBl-MfNjFIHi_lXGbY/edit?usp=drive_link",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"SupportedTargetPlatforms": [
+		"Win64"
+	],
+	"Modules": [
+		{
+			"Name": "VRAMBuddy",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		}
+	]
+
+}
